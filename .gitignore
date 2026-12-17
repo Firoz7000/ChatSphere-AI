@@ -1,0 +1,18 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Database
+data/
+*.db
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
